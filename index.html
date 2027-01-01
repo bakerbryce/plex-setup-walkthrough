@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Plex Setup Guide — Easy Step-by-Step Walkthrough</title>
+  <title>Plex Setup Guide</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="top-bar">
     <div class="top-bar-inner">
-      <div class="brand">plex<span>&gt;</span> Easy Setup Guide</div>
+      <div class="brand">plex<span>&gt;</span> Setup Guide</div>
       <div class="step-counter" id="stepCounter" aria-live="polite">Step 1 of 7</div>
     </div>
 
@@ -17,19 +17,21 @@
     <nav class="tracker-wrapper" aria-label="Setup progress">
       <ol class="tracker" id="trackerList"></ol>
     </nav>
+    <div class="guide-navigation">
+      <div class="nav-controls">
+        <button type="button" class="btn btn-back" id="prevBtn">← Back</button>
+        <button type="button" class="btn btn-next" id="nextBtn">Next →</button>
+      </div>
+    </div>
   </header>
 
   <main class="container">
+    <noscript><p class="card">Enable JavaScript or <a href="Plex_Setup_Visual_Guide.pdf">open the PDF guide</a>.</p></noscript>
     <section class="card" id="stepCard" aria-live="polite"></section>
-
-    <div class="nav-controls">
-      <button type="button" class="btn btn-back" id="prevBtn">← Back</button>
-      <button type="button" class="btn btn-next" id="nextBtn">Next Step →</button>
-    </div>
   </main>
 
   <footer class="footer">
-    <p>Need to start over? <button type="button" class="link-reset" id="resetBtn">Restart from Step 1</button></p>
+    <p><button type="button" class="link-reset" id="resetBtn">Start over</button></p>
   </footer>
 
   <script src="app.js"></script>
