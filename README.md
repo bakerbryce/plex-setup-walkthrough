@@ -1,6 +1,6 @@
-# Plex Senior-Friendly Interactive Setup Walkthrough
+# Friendly Interactive Setup Walkthrough for Plex
 
-A lightweight, mobile-responsive static website designed for hosting on **GitHub Pages**. It guides non-technical users and seniors one tap at a time through accepting a Plex invitation, signing in with Google, installing the Plex app on their TV/streaming device, and linking their TV via `plex.tv/link`.
+A lightweight, mobile-responsive static website designed for hosting on **GitHub Pages**. It guides non-technical users and seniors one tap at a time through accepting a Plex invitation, signing in with Google or Apple ID, installing the Plex app on their TV/streaming device, and linking their TV via `plex.tv/link`.
 
 ## Included Files
 
